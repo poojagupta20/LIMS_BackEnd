@@ -1,0 +1,30 @@
+{
+  "expo": {
+    "name": "DC Refractory LIMS",
+    "slug": "dc-refractory-lims-mobile",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "android": {
+      "package": "com.danielicorus.limsmobile",
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.POST_NOTIFICATIONS"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Allow DC Refractory LIMS to scan sample QR codes and barcodes."
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "cameraPermission": "Allow DC Refractory LIMS to capture sample condition photos."
+        }
+      ]
+    ]
+  }
+}
