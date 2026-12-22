@@ -10,21 +10,58 @@
       "permissions": [
         "android.permission.CAMERA",
         "android.permission.POST_NOTIFICATIONS"
+      ],
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-foreground.png",
+        "monochromeImage": "./assets/adaptive-monochrome.png",
+        "backgroundColor": "#0F172A"
+      },
+      "allowBackup": false,
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.SYSTEM_ALERT_WINDOW"
       ]
     },
     "plugins": [
       [
         "expo-camera",
         {
-          "cameraPermission": "Allow DC Refractory LIMS to scan sample QR codes and barcodes."
+          "cameraPermission": "Allow DC Refractory LIMS to scan sample QR codes and barcodes.",
+          "microphonePermission": false,
+          "recordAudioAndroid": false
         }
       ],
       [
         "expo-image-picker",
         {
-          "cameraPermission": "Allow DC Refractory LIMS to capture sample condition photos."
+          "cameraPermission": "Allow DC Refractory LIMS to capture sample condition photos.",
+          "microphonePermission": false
         }
-      ]
-    ]
+      ],
+      "expo-asset",
+      [
+        "expo-notifications",
+        {
+          "color": "#D75D36",
+          "defaultChannel": "default",
+          "icon": "./assets/notification-icon.png"
+        }
+      ],
+      "./plugins/withLanHttp",
+      [
+        "expo-splash-screen",
+        {
+          "image": "./assets/splash-icon.png",
+          "imageWidth": 180,
+          "backgroundColor": "#0F172A"
+        }
+      ],
+      "expo-status-bar"
+    ],
+    "description": "Scan refractory samples, confirm receipt and get laboratory alerts.",
+    "platforms": [
+      "android"
+    ],
+    "icon": "./assets/icon.png"
   }
 }

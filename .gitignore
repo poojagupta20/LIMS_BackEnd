@@ -16,3 +16,7 @@ npm-debug.*
 yarn-debug.*
 yarn-error.*
 .DS_Store
+*.aab
+*.apk
+*service-account*.json
+*firebase-adminsdk*.json
